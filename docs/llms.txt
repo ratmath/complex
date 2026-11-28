@@ -2,7 +2,7 @@
 
 > Complex and hypercomplex numbers for RatMath: exact complex arithmetic, honest branches, certified complex analysis, quaternions and octonions. Part of the RatMath Shelf; numbers come from @ratmath/core (a peer dependency). ESM: `import * as complex from "@ratmath/complex"`.
 
-Built from 0.3.0, commit 5801d7f plus uncommitted changes. `file:line` is relative to the package root (also node_modules/@ratmath/complex/); on GitHub: https://github.com/ratmath/complex/blob/5801d7f/<file>#L<line>. Docs pages are under https://ratmath.com/complex/. Full types: index.d.ts.
+Built from 0.3.0, commit 180da31. `file:line` is relative to the package root (also node_modules/@ratmath/complex/); on GitHub: https://github.com/ratmath/complex/blob/180da31/<file>#L<line>. Docs pages are under https://ratmath.com/complex/. Full types: index.d.ts.
 
 Types: `type RationalLike = Rational | bigint | number | string`; `type ComplexLike = Complex | RationalLike | readonly [RationalLike, RationalLike] | { re: RationalLike; im: RationalLike }`; `type Enclosable = ComplexLike | Rect | Disc`; `type IntervalLike = RationalLike | RationalInterval | Bounds | readonly [RationalLike, RationalLike]`; `type Side = "above" | "below" | "right" | "left"`; `type Precision = number | { bits?: number }`; `type FunctionName = "exp" | "sin" | "cos" | "tan" | "sinh" | "cosh" | "tanh" | "log" | "sqrt" | "asin" | "acos" | "atan" | "asinh" | "acosh" | "atanh"`; `type Infinity = typeof infinity`; `type SpherePoint = ComplexLike | Infinity`; `type MobiusKind = "identity" | "elliptic" | "parabolic" | "hyperbolic" | "loxodromic"`; `type AnalyticFunction = string | ((z: CTM) => CTM | Enclosable) | { type: string }`; `type ContourLike = Contour | Rect | Disc | readonly ComplexLike[]`
 
