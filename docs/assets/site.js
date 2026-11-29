@@ -1,8 +1,8 @@
 // Shared page furniture for the complex docs: the contents column, the theme
 // switch and the code boxes. Add each topic page to PAGES as it is written.
 
-import * as A from "./complex.js?v=fd6e24a729";
-import { mountRunboxes } from "./runbox.js?v=fd6e24a729";
+import * as A from "./complex.js?v=717af4174c";
+import { mountRunboxes } from "./runbox.js?v=717af4174c";
 
 export { A };
 
