@@ -1,6 +1,6 @@
 # @ratmath/complex 0.3.0: full documentation
 
-> Complex and hypercomplex numbers for RatMath: exact complex arithmetic, honest branches, certified complex analysis, quaternions and octonions. From https://ratmath.com/complex/, commit 5801d7f. Each page ends with a runnable example; in it, PRINT(...) prints.
+> Complex and hypercomplex numbers for RatMath: exact complex arithmetic, honest branches, certified complex analysis, quaternions and octonions. From https://ratmath.com/complex/, commit 9690eea. Each page ends with a runnable example; in it, PRINT(...) prints.
 
 
 ---
